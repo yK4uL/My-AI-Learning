@@ -40,3 +40,5 @@ for i in range(len(names)):
         '总分：',totals[i],
         '平均分：',f'{averages[i]:.2f}'
     )
+
+#这是我的第一次Git版本更新训练
