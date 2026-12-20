@@ -20,3 +20,5 @@ env/
 Thumbs.db
 
 /Day16/
+# SQLite 数据库文件
+01-Python-Basics/Day26/school.db
